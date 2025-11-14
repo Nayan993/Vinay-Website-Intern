@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aananyas Global (OPC) PVT. LTD.</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <!-- Logo (Left Side) -->
+        <div class="logo">
+            <img src="images/clogo 2.jpeg" alt="Company Logo">
+        </div>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+
+        <!-- Hamburger Menu (Right Side) -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+    <section class="company-section">
+        <!-- Left Side (Company Name and Subline) -->
+        <div class="company-info">
+            <h1>Aananyas Global (OPC) PVT. LTD.</h1>
+            <h2>Rooted in Tradition, Driven by Innovation!</h2>
+            <h3>Our vision is to revolutionize the industry with innovative solutions, delivering excellence and value to our customers. We strive to create a future driven by technology, sustainability, and customer satisfaction.</h3>
+        </div>
+
+        <!-- Right Side (GIF Video) -->
+        <div class="company-video">
+            <img src="images/brain-unscreen.gif" alt="Tech Skull" />
+        </div>
+    </section>
+    <section class="about-us" id="about">
+        <div class="section-header">
+            <h2>About Us</h2>
+            <p>We specialize in various fields including IT, Agriculture, and Spices, delivering top-notch solutions in
+                each domain.</p>
+        </div>
+
+        <div class="button-container">
+            <button class="tab-button active" onclick="changeContent('it')">IT</button>
+            <button class="tab-button" onclick="changeContent('agriculture')">Agriculture</button>
+            <button class="tab-button" onclick="changeContent('spices')">Spices</button>
+        </div>
+
+        <!-- Content Card -->
+        <div class="content-card">
+            <!-- IT Content -->
+            <div class="content active" id="it-content">
+                <div class="video-container">
+                    <video src="images/drone.mp4.mp4" autoplay muted loop></video>
+                </div>
+                <div class="text-container">
+                    <h3>IT Services</h3>
+                    <p>"We specialize in providing cutting-edge technological solutions that drive innovation and
+                        efficiency in various industries. Our expertise spans across diverse sectors, including advanced
+                        drone technology, solar energy systems, and large-scale data centers. By leveraging the latest
+                        advancements in artificial intelligence, cloud computing, and data analytics, we create tailored
+                        solutions that empower businesses to streamline operations, enhance productivity, and embrace
+                        sustainable growth. Whether it's deploying high-performance drones for precision agriculture or
+                        designing scalable data infrastructures, we are committed to shaping the future of technology
+                        and making a positive impact on the world."</p>
+                </div>
+            </div>
+
+            <!-- Agriculture Content -->
+            <div class="content" id="agriculture-content">
+                <div class="video-container">
+                    <video src="images/agri.mp4.mp4" autoplay muted loop></video>
+                </div>
+                <div class="text-container">
+                    <h3>Agriculture</h3>
+                    <p>"Our agriculture services are dedicated to supporting farmers and agribusinesses through
+                        innovative solutions that promote sustainability, efficiency, and profitability. We integrate
+                        advanced technologies like smart irrigation systems, crop monitoring with drones, and precision
+                        farming techniques to optimize yield and minimize resource waste. Our expertise also extends to
+                        organic farming, where we advocate for eco-friendly practices that enhance soil health and
+                        reduce the reliance on harmful pesticides. By working closely with agricultural experts and
+                        adopting the latest research, we help our partners overcome the challenges of modern-day farming
+                        and pave the way for a more sustainable food future."</p>
+                </div>
+            </div>
+
+            <!-- Spices Content -->
+            <div class="content" id="spices-content">
+                <div class="video-container">
+                    <video src="images/spices.mp4.mp4" autoplay muted loop></video>
+                </div>
+                <div class="text-container">
+                    <h3>Spices</h3>
+                    <p>"As one of the leading suppliers of premium spices, we offer a wide variety of products that
+                        enhance the flavors of cuisines from around the world. Our range includes everything from
+                        aromatic herbs and flavorful seasonings to rare, high-quality spices sourced from across the
+                        globe. We work directly with farmers and suppliers to ensure the highest standards of quality,
+                        freshness, and sustainability. With a deep commitment to supporting fair trade practices and
+                        maintaining strong relationships with our partners, we bring the finest spices to your kitchen,
+                        enabling chefs, restaurateurs, and home cooks to create exceptional dishes with authentic taste
+                        and bold flavors."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="deals-section">
+        <div class="section-header">
+            <h2>What We Deal In</h2>
+        </div>
+
+        <div class="cards-container">
+            <!-- IT Card -->
+            <div class="card it-card">
+                <img src="images/drone.jpg" alt="IT">
+                <div class="card-content">
+                    <h3>IT</h3>
+                    <p>We specialize in drones, solar solutions, data centers, and more.</p>
+                    <!-- <button class="know-more-btn">Know More <span>&#8594;</span></button> -->
+                </div>
+            </div>
+
+            <!-- Agriculture Card -->
+            <div class="card agriculture-card">
+                <img src="images/agri.jpg" alt="Agriculture">
+                <div class="card-content">
+                    <h3>Agriculture</h3>
+                    <p>We provide innovative solutions in farming, crop management, and more.</p>
+                    <!-- <button class="know-more-btn">Know More <span>&#8594;</span></button> -->
+                </div>
+            </div>
+
+            <!-- Spices Card -->
+            <div class="card spices-card">
+                <img src="images/spices.jpg" alt="Spices">
+                <div class="card-content">
+                    <h3>Spices</h3>
+                    <p>We offer a wide range of spices with quality and authenticity.</p>
+                    <!-- <button class="know-more-btn">Know More <span>&#8594;</span></button> -->
+                </div>
+            </div>
+        </div>
+    </section>
+  
+    <section id="team">
+        <h2>Our Team</h2>
+        <div class="team-container">
+            <div class="team-card">
+                <img src="images/md.jpeg" alt="Team Member 1">
+                <h3>Vinay Kumar</h3>
+                <p>M.D</p>
+                <a href="vinay-kumar.html" class="know-more">Know More <span>&#8594;</span></a>
+            </div>
+            <div class="team-card">
+                <img src="images/sakshi.jpg" alt="Team Member 2">
+                <h3>Lal Sakshi Raina</h3>
+                <p>Director</p>
+                <a href="sakshi.html" class="know-more">Know More <span>&#8594;</span></a>
+            </div>
+            <div class="team-card">
+                <img src="images/jchandra2.jpg" alt="Team Member 3">
+                <h3>Jagdish Chander Raina</h3>
+                <p>Director</p>
+                <a href="jagdish.html" class="know-more">Know More <span>&#8594;</span></a>
+            </div>
+            <!-- Add more cards as needed -->
+        </div>
+    </section>
+    <footer class="footer" id="contact">
+        <div class="footer-left">
+            <h2 class="company-name">Aananyas Global (OPC) PVT. LTD.</h2>
+            <p class="copyright">© 2024 Aananyas Global (OPC) PVT. LTD. All rights reserved.</p>
+        </div>
+        <div class="footer-right">
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <a href="#" class="social-link">Instagram</a>
+                <a href="#" class="social-link">Twitter</a>
+                <a href="mailto:yourmail@example.com" class="social-link">Gmail</a>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="gallery.html" class="footer-link">Gallery</a>
+                <a href="index.html#about" class="footer-link">About</a>
+                <a href="index.html#team" class="footer-link">Our Team</a>
+            </div>
+        </div>
+    </footer>
+    
+
+    <script src="script.js"></script> <!-- JavaScript File -->
+</body>
+
+</html>

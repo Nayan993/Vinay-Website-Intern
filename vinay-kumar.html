@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinay Kumar - Profile</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+      <!-- Navbar -->
+      <nav class="navbar">
+        <!-- Logo (Left Side) -->
+        <div class="logo">
+            <img src="images/clogo 2.jpeg" alt="Company Logo">
+        </div>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+
+        <!-- Hamburger Menu (Right Side) -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Profile Section -->
+    <section class="profile">
+        <div class="container">
+            <div class="profile-row">
+                <div class="profile-image">
+                    <img src="images/md.jpeg" alt="Vinay Kumar">
+                </div>
+                <div class="profile-info">
+                    <h1>Vinay Kumar - M.D</h1>
+                    <p>
+                        I was born in Konda village of district Bastar (then Madhya Pradesh) and received my 
+                        primary education in Shri Ramakrishna Mission School. In my adolescence, I joined Swami 
+                        Vivekananda Foundation, Belur Math and during this time, at the young age of 6, I got engaged 
+                        in various social works for the upliftment of the local tribal society...
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience & Other Details -->
+    <section class="details">
+        <div class="container">
+            <h2>Work Experience</h2>
+            <ul>
+                <li>Year 1991 as independent India reporter</li>
+                <li>Rashtriya Sahara, Hindi daily news from the year 1997-2010</li>
+                <li>Worked in Sahara Samay News Channel from 2010-2014</li>
+                <li>Air Sahara Airlines as Business Development/MCO for 1 year</li>
+                <li>Worked on Railways & Agriculture projects for SaharaNext</li>
+                <li>Experience with Financial Services (Govt. of India) during the Corona epidemic</li>
+            </ul>
+
+            <h2>Core Competency</h2>
+            <ul>
+                <li>Higher Education</li>
+                <li>Railways, Health and Welfare</li>
+                <li>Small and Medium Enterprises</li>
+                <li>Food and Public Distribution</li>
+                <li>Journalism, Telecommunication</li>
+                <li>Flying and Civil Aviation</li>
+                <li>Information Technology and Service Sector</li>
+            </ul>
+
+            <h2>Positions Held</h2>
+            <ul>
+                <li>Advisor SME Chamber of India</li>
+                <li>Nominated Director, MP State Cooperative Janaushadhi Marketing Limited</li>
+                <li>Editor in Chief of a renowned monthly magazine</li>
+                <li>Former Governing Body Member, Bharti College (Delhi University)</li>
+            </ul>
+
+            <h2>Awards</h2>
+            <ul>
+                <li>Media Ratna 2022 Award</li>
+                <li>Rashtriya Gaurav Samman 2021</li>
+                <li>Awadh Smriti Samman 2022</li>
+            </ul>
+
+            <h2>Technical Skills</h2>
+            <ul>
+                <li>Passed Pilot Aptitude Battery Test in 1990</li>
+            </ul>
+        </div>
+    </section>
+    <footer class="footer" id="contact">
+        <div class="footer-left">
+            <h2 class="company-name">Aananyas Global (OPC) PVT. LTD.</h2>
+            <p class="copyright">© 2024 Aananyas Global (OPC) PVT. LTD. All rights reserved.</p>
+        </div>
+        <div class="footer-right">
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <a href="#" class="social-link">Instagram</a>
+                <a href="#" class="social-link">Twitter</a>
+                <a href="mailto:yourmail@example.com" class="social-link">Gmail</a>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="gallery.html" class="footer-link">Gallery</a>
+                <a href="index.html#about" class="footer-link">About</a>
+                <a href="index.html#team" class="footer-link">Our Team</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Toggle Mobile Menu
+        const hamburger = document.querySelector(".hamburger");
+        const navLinks = document.querySelector(".nav-links");
+
+        hamburger.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+        });
+    </script>
+
+</body>
+</html>
